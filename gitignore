@@ -1,0 +1,23 @@
+# Gerado automaticamente pelos scripts do laboratório — não versionar
+wordlists/
+evidencias/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Cookies/sessão temporários (se algum script gerar fora do padrão)
+*.cookies.txt
+.dvwa_cookies_*.txt
+
+# Arquivos de ambiente/credenciais locais
+.env
+
+# SO / editores
+.DS_Store
+*.swp
+.idea/
+.vscode/
