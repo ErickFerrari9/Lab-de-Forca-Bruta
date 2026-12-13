@@ -159,4 +159,4 @@ python3 dvwa_bruteforce_csrf.py \
 
 ## Autor
 
-Projeto de estudo em cibersegurança — Erick Oliveira Ferrari/ Erick\Ferrari9.
+Projeto de estudo em cibersegurança — Erick Oliveira Ferrari/ ErickFerrari9.
